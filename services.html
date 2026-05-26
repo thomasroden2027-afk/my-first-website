@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Supermercado+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+      <nav>
+        <ul class="navbar">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./aboutUs.html">About Us</a></li>
+        </ul>
+    </nav>
+<div class="main-container">
+<h1>The Courtside Collective</h1>
+<h2>Create A New Account</h2>
+<h3>Membership Plans:</h3>
+<table border="">
+    <thead>
+        <tr>
+            <th>Tier</th>
+            <th>Price</th>
+            <th>Key Features</th>
+            <th>Best for</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Scout</td>
+            <td>Free</td>
+            <td>Browse athlete profiles, view highlight reels, post highlights (up to 3 per week), direct message to player/coach (2 per week)</td>
+            <td>Trying out the platform</td>
+        </tr>
+        <tr>
+            <td>Pro</td>
+            <td>$9.99/month</td>
+            <td>unlimited uploads, priority on profile visibility, unlimited messaging, access to recruiting events, have your highlights considered for the "Highlights of the Day" post</td>
+            <td>Serious Athlete</td>
+        </tr>
+        <tr>
+            <td>Coach Elite</td>
+            <td>$19.99/month</td>
+            <td>unlimited messaging, schedule recruting events, build unlimited rosters, save profiles that catch your attention, post highlights of your program</td>
+            <td>Coaches/Scouts</td>
+        </tr>
+        <tr>
+            <td>Custom</td>
+            <td>$15.99</td>
+            <td>build your own plan, choose the perks that best fit what you are trying to do</td>
+            <td>anyone</td>
+        </tr>
+    </tbody>
+</table>
+<hr>
+<hr>
+<hr>
+<h1>Memberships</h1>
+<form action="submission.html">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+    <br>
+    <label for="email">Email</label>
+    <input type="text" id="email" name="email" required>
+    <br>
+    <label for="phone number">Phone Number</label>
+    <input type="text" placeholder="not required" id="phone number" name="phone number">
+    <br>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+    <hr>
+    <label for="sport">Sport</label>
+    <select name="sport" id="sport" required>
+        <option value="select">--Select your sport--</option>
+        <option value="basketball">Basketball</option>
+        <option value="football">Football</option>
+        <option value="volleyball">Volleyball</option>
+        <option value="baseball">Baseball</option>
+        <option value="soccer">Soccer</option>
+        <option value="track">Track</option>
+        <option value="tennis">Tennis</option>
+        <option value="other">Other</option>
+    </select>
+    <br>
+    <label for="other">If you selected "other", which sport?</label>
+    <input type="text" id="other" name="other">
+    <hr>
+    <label for="usertype">I am a</label>
+    <select name="usertype" id="usertype">
+        <option value="select">--Select one--</option>
+        <option value="athlete">Athlete</option>
+        <option value="coach">Coach</option>
+        <option value="scout">Scout</option>
+    </select>
+    <br>
+    <label for="division">What division do you want to play/ which division do scout/coach for</label>
+    <select name="division" id="disivion" required>
+        <option value="division 1">Division 1</option>
+        <option value="division 2">Division 2</option>
+        <option value="division 3">Division 3</option>
+        <option value="junior college">Junior College</option>
+        <option value="naia">NAIA</option>
+    </select>
+    <hr>
+    <p>Membership tier</p>
+    <input type="radio" id="scout" name="scout">
+    <label for="scout" id="scout">Scout-free</label>
+    <br>
+    <input type="radio" id="pro" name="pro">
+    <label for="pro">Pro-$9.99/month</label>
+    <br>
+    <input type="radio" id="coach elite" name="coach elite">
+    <label for="coach elite">Coach Elite-$19.99/month</label>
+    <br>
+    <input type="radio" id="custom" name="custom">
+    <label for="custom" id="custom">Custom-$15.99</label>
+    <hr>
+    <input type="submit">
+</form>
+</div>
+
+<div class="main-container">
+<hr>
+<footer>
+  <div class="footer-content">
+    <div class="contact-info">
+      <h3>Contact Us</h3>
+      <p>Email: info@mywebsite.com</p>
+      <p>Phone: (555) 123-4567</p>
+      <p>Address: 123 Main Street, Maine, ST 12345</p>
+    </div>
+    
+    <div class="quick-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+      </ul>
+    </div>
+    
+    <div class="social-media">
+      <h3>Follow Us</h3>
+      <p>Facebook | Twitter | Instagram</p>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; 2024 Courtside Collective. All rights reserved.</p>
+  </div>
+</footer>
+</div>
+
+</body>
+</html>
